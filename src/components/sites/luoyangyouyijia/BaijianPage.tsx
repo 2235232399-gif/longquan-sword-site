@@ -1,4 +1,4 @@
-"use client";
+import "./site.css";
 
 import { useEffect, useMemo, useState } from "react";
 import ProductCard from "./ProductCard";
