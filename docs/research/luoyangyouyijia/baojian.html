@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>龍泉劍舖 · 手工鍛打刀劍 · 收藏級</title>
+<meta name="description" content="龍泉手工鍛打刀劍，花紋鋼劍身、純銅裝具，收藏陳列與武術練習皆宜。全球皆可郵寄，7 天無條件退換。">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=20261028e">
+</head>
+<body>
+
+<!-- 顶栏：币种 -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="tl">龍泉鍛造刀劍 · 全球皆可郵寄</span>
+    <div class="cur-switch"></div>
+    <div class="lang-switch"></div>
+  </div>
+</div>
+
+<!-- 头部 -->
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <span class="brand-name">龍泉劍舖</span>
+      <span class="brand-slogan">手工鍛打 · 收藏級刀劍</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">全部商品</a>
+      <a href="index.html?cat=jian">劍類</a>
+      <a href="index.html?cat=dao">刀類</a>
+      <a href="index.html?cat=qiangji">槍 · 戟</a>
+      <a href="index.html?cat=shoucang">收藏級</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>手工鍛打 · 收藏級刀劍</h1>
+      <p>龍泉古法工藝，花紋鋼摺疊鍛打，純銅裝具手工雕刻。<br>每把皆有現貨實拍，可先看細節再決定。</p>
+      <div class="badges">
+        <span>全球皆可郵寄</span><span>7–10 工作天到貨</span><span>7 天無條件退換</span>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a class="cta wa" href="#" id="heroWa">WhatsApp 詢價</a>
+      <a class="cta line" href="#" id="heroLine">加 LINE 看實拍</a>
+    </div>
+  </div>
+</section>
+
+<!-- 三步引导：核心目的 = 加私域 -->
+<section class="wrap">
+  <div class="steps">
+    <div class="step"><span class="num">1</span><div><b>挑款式</b><br>點進去看實拍與規格</div></div>
+    <div class="step"><span class="num">2</span><div><b>加我們</b><br>LINE / WhatsApp / 微信</div></div>
+    <div class="step"><span class="num">3</span><div><b>報價出貨</b><br>當地貨幣報價 · 7–10 天到貨</div></div>
+  </div>
+  <p class="steps-note">本站只做商品目錄，<b>不提供線上結帳</b>。加我們確認庫存、拿到實拍影片後再下單，更安全。</p>
+</section>
+
+<!-- 列表 -->
+<main class="wrap">
+  <div class="toolbar">
+    <select id="cat" aria-label="分類"></select>
+    <input id="q" type="search" placeholder="搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）" aria-label="搜尋">
+    <select id="sort" aria-label="排序">
+      <option value="">推薦排序</option>
+      <option value="hot">人氣熱銷</option>
+      <option value="asc">價格由低到高</option>
+      <option value="desc">價格由高到低</option>
+    </select>
+    <span class="cnt">共 <b id="count">0</b> 件</span>
+  </div>
+
+  <div class="grid" id="grid"><!-- JS 渲染 --></div>
+
+  <!-- 中段 CTA -->
+  <div class="d-sec cta-sec" style="margin-bottom:40px">
+    <h2>找不到想要的款式？</h2>
+    <p>告訴我們用途（收藏 / 送禮 / 練習）、預算與想要的形制，我們按你的需求幫你配，不合適的我們直說。</p>
+    <div class="cta-row big-cta" style="justify-content:center">
+      <a class="cta wa" id="midWa" href="#">WhatsApp 詢價</a>
+      <a class="cta line" id="midLine" href="#">LINE 詢價</a>
+      <a class="cta wx" href="javascript:void(0)" id="midWx" data-copy="">微信</a>
+    </div>
+  </div>
+</main>
+
+<!-- 底部 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>關於我們</h4>
+        <p class="ft-about">
+          我們只做手工鍛打的刀劍。鋼坯進窯燒到通紅，出爐上砧，一錘一錘把料打實打勻，
+          反覆折疊數十次火，把雜質和氣孔逼出去。刀身的韌性和花紋全在這一關定下來，
+          機器衝壓做不出這種效果。
+        </p>
+        <p class="ft-about">
+          刃口走覆土燒刃，只淬刃不淬背，出來刃硬背韌；再回火去應力、手工研磨開鋒。
+          裝具用純銅或黃銅，鞘選黑檀、魚皮，重心按手感配。<br>
+          每件出貨前都拍實物照給你確認，看到滿意再發。
+        </p>
+      </div>
+      <div>
+        <h4>聯繫方式</h4>
+        <a href="#" id="ftWa">WhatsApp：<span class="contact-val" data-k="whatsapp"></span></a>
+        <a href="#" id="ftLine">LINE：<span class="contact-val" data-k="line"></span></a>
+        <a href="javascript:void(0)" id="ftWx">微信：<span class="contact-val" data-k="wechat"></span></a>
+      </div>
+      <div>
+        <h4>購買說明</h4>
+        <a href="javascript:void(0)">全球皆可郵寄</a>
+        <a href="javascript:void(0)">7–10 個工作天到貨</a>
+        <a href="javascript:void(0)">7 天無條件退換</a>
+      </div>
+    </div>
+    <div class="copy">© <span id="yr"></span> 龍泉劍舖 · 本站為商品目錄，交易請透過 WhatsApp / LINE / 微信 確認</div>
+  </div>
+</footer>
+
+<script src="data/products.js?v=20261028e"></script>
+<script src="data/variants.js?v=20261028e"></script>
+<script src="data/i18n.js?v=20261028e"></script>
+<script src="data/en.js?v=20261028e"></script>
+<script src="app.js?v=20261028e"></script>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+(function(){
+  var k = window.SITE_CONFIG.CONTACT || {};
+  function hook(id, href, copy){
+    var el = document.getElementById(id);
+    if(!el) return;
+    if(copy){ el.setAttribute('data-copy', copy); }
+    else if(href){ el.href = href; }
+  }
+  var msg = encodeURIComponent('你好，我想詢問刀劍的價格與現貨');
+  hook('heroWa', k.wa_link ? k.wa_link + '?text=' + msg : '#');
+  hook('heroLine', k.line_link || '#');
+  hook('midWa',  k.wa_link ? k.wa_link + '?text=' + msg : '#');
+  hook('midLine', k.line_link || '#');
+  hook('midWx', null, k.wechat || '');
+  hook('ftWa', k.wa_link || '#');
+  hook('ftLine', k.line_link || '#');
+  var ftWx = document.getElementById('ftWx');
+  if(ftWx) ftWx.setAttribute('data-copy', k.wechat || '');
+})();
+</script>
+</body>
+</html>

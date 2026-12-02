@@ -1,0 +1,4274 @@
+{
+  "source": {
+    "initial": {
+      "label": "initial",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑原木素装唐横刀一体花纹钢刀剑刀具防身冷兵器未开刃",
+          "price": "¥2,840",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "青龙偃月刀龙泉武圣关羽关公大刀冷艳锯碳钢冷兵器未开刃装饰摆件",
+          "price": "¥1,180",
+          "tag": "入门首选",
+          "badge": "热销",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 想知道運到你那邊多少錢？問我就行",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "tips": [
+      "掌櫃在線 · 想知道運到你那邊多少錢？問我就行",
+      "掌櫃在線 · 手工鍛打現貨，可傳實拍影片給你看",
+      "掌櫃在線 · 不知選哪把？說用途我幫你配"
+    ],
+    "catJian": {
+      "label": "cat-jian",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 434 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "龙泉剑正品汉剑八面宝剑真剑长剑冷兵器古风道具摆件花纹钢未开刃",
+          "price": "¥1,930",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s017",
+          "img": "assets/t/s017_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑螭虎汉剑八面花纹钢收藏刀剑刀具防身冷兵器未开刃",
+          "price": "¥4,220",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s009",
+          "img": "assets/t/s009_1.jpg"
+        }
+      ],
+      "cat": "jian",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 第一次買刀劍？我教你怎麼挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 49948
+    },
+    "searchHans": {
+      "label": "search-hans",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 166 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "龙泉剑正品汉剑八面宝剑真剑长剑冷兵器古风道具摆件花纹钢未开刃",
+          "price": "¥1,930",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s017",
+          "img": "assets/t/s017_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑螭虎汉剑八面花纹钢收藏刀剑刀具防身冷兵器未开刃",
+          "price": "¥4,220",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s009",
+          "img": "assets/t/s009_1.jpg"
+        },
+        {
+          "name": "花纹钢八面汉剑 · 戎战",
+          "price": "¥1,170",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "g01",
+          "img": "assets/t/g01_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "汉剑",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 第一次買刀劍？我教你怎麼挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 20064
+    },
+    "sortAsc": {
+      "label": "sort-asc",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑 武术剑回笼穗 武术宝剑用带珠剑须剑穗冰丝",
+          "price": "¥420",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s036",
+          "img": "assets/t/s036_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 剑套剑袋 龙泉剑单层剑袋 未开刃武术剑袋",
+          "price": "¥440",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s039",
+          "img": "assets/t/s039_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 玉剑穗剑须 团队教练未开刃武术剑配件软剑搭配装饰",
+          "price": "¥440",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s045",
+          "img": "assets/t/s045_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 绿色多功能剑袋 晨练软剑携行袋 未开刃武术剑用品",
+          "price": "¥500",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s053",
+          "img": "assets/t/s053_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "asc",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 武館、團購、店裡陳列，另外報價",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82454
+    },
+    "sortDesc": {
+      "label": "sort-desc",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "龙泉宝剑巨阙剑汉剑张叶胜作品大漆鞘八面花纹钢刀剑未开刃旗舰店",
+          "price": "¥307,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s154",
+          "img": "assets/t/s154_1.jpg"
+        },
+        {
+          "name": "精品宝剑百炼手锻千层钢古法烧刃手工推磨珍珠鱼皮宝石唐剑未开刃",
+          "price": "¥95,840",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s044",
+          "img": "assets/t/s044_1.jpg"
+        },
+        {
+          "name": "龙泉宝剑清龙泉剑张叶胜大师作品花纹钢真剑收藏刀剑未开刃旗舰店",
+          "price": "¥91,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s120",
+          "img": "assets/t/s120_1.jpg"
+        },
+        {
+          "name": "龙泉宝剑张叶胜汉剑作品八面花纹钢镀银龙之剑长刀剑未开刃旗舰店",
+          "price": "¥91,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s152",
+          "img": "assets/t/s152_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "desc",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 武館、團購、店裡陳列，另外報價",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82449
+    },
+    "hans": {
+      "label": "hans",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑原木素装唐横刀一体花纹钢刀剑刀具防身冷兵器未开刃",
+          "price": "¥2,840",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "青龙偃月刀龙泉武圣关羽关公大刀冷艳锯碳钢冷兵器未开刃装饰摆件",
+          "price": "¥1,180",
+          "tag": "入门首选",
+          "badge": "热销",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "剑类",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀类",
+          "index.html?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可邮寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 个工作天到货",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天无条件退换",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 武馆、团购、店里陈列，另外报价",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hans",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "en": {
+      "label": "en",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "Longquan Sword Shop · Hand‑forged · Collector‑grade blades",
+      "lang": "en",
+      "cur": "CNY",
+      "langSel": "en",
+      "count": "728 items",
+      "cards": 4,
+      "first": [
+        {
+          "name": "Longquan Sword · Pattern-welded steel",
+          "price": "¥2,840",
+          "tag": "Pattern steel",
+          "badge": "",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "Sword · High-manganese steel",
+          "price": "¥1,150",
+          "tag": "Best seller",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "Han Sword · Pattern-welded steel",
+          "price": "¥5,340",
+          "tag": "Pattern steel",
+          "badge": "",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "Green Dragon Crescent Blade · Carbon steel",
+          "price": "¥1,180",
+          "tag": "Starter pick",
+          "badge": "",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "All items"
+        ],
+        [
+          "jian",
+          "Swords"
+        ],
+        [
+          "dao",
+          "Sabers"
+        ],
+        [
+          "qiangji",
+          "Polearms"
+        ],
+        [
+          "shoucang",
+          "Collector"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "Recommended"
+        ],
+        [
+          "hot",
+          "Best selling"
+        ],
+        [
+          "asc",
+          "Price: low to high"
+        ],
+        [
+          "desc",
+          "Price: high to low"
+        ]
+      ],
+      "q": "",
+      "placeholder": "Search name, steel or type…",
+      "nav": [
+        [
+          "All items",
+          "index.html"
+        ],
+        [
+          "Swords",
+          "index.html?cat=jian"
+        ],
+        [
+          "Sabers",
+          "index.html?cat=dao"
+        ],
+        [
+          "Polearms",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "Collector",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "Ask price on WhatsApp",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "See real photos on LINE",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp: +852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE: ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "WeChat: ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "Shipped worldwide",
+          "javascript:void(0)"
+        ],
+        [
+          "Ships in 7–10 working days",
+          "javascript:void(0)"
+        ],
+        [
+          "7-day no-questions returns",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "We are online — tell us your budget and we will pick the best match",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "WeChat",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "Ask<br>now",
+      "wxLabels": [
+        "WeChat"
+      ],
+      "storedLang": "en",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 86161
+    },
+    "hant": {
+      "label": "hant",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "CNY",
+      "langSel": "hant",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "¥2,840",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "歸榮之劍 · 戰友退伍紀念劍",
+          "price": "¥1,150",
+          "tag": "熱銷",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龍泉寶劍君臨漢劍八面花紋鋼一體刀劍刀具防身冷兵器未開刃",
+          "price": "¥5,340",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "¥1,180",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "劍類",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀類",
+          "index.html?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可郵寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天無條件退換",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "usd": {
+      "label": "usd",
+      "url": "https://luoyangyouyijia.com/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "歸榮之劍 · 戰友退伍紀念劍",
+          "price": "US$161",
+          "tag": "熱銷",
+          "badge": "",
+          "id": "d04",
+          "img": "assets/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龍泉寶劍君臨漢劍八面花紋鋼一體刀劍刀具防身冷兵器未開刃",
+          "price": "US$748",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s013",
+          "img": "assets/t/s013_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "劍類",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀類",
+          "index.html?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可郵寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天無條件退換",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "queryDao": {
+      "label": "query-dao",
+      "url": "https://luoyangyouyijia.com/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "assets/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "assets/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "劍類",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀類",
+          "index.html?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可郵寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天無條件退換",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockHidden": {
+      "label": "dock-hidden",
+      "url": "https://luoyangyouyijia.com/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "assets/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "assets/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "劍類",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀類",
+          "index.html?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可郵寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天無條件退換",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock hide",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "flex",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockShown": {
+      "label": "dock-shown",
+      "url": "https://luoyangyouyijia.com/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "assets/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "assets/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "assets/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "assets/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "index.html"
+        ],
+        [
+          "劍類",
+          "index.html?cat=jian"
+        ],
+        [
+          "刀類",
+          "index.html?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "index.html?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "index.html?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "javascript:void(0)"
+        ],
+        [
+          "全球皆可郵寄",
+          "javascript:void(0)"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "javascript:void(0)"
+        ],
+        [
+          "7 天無條件退換",
+          "javascript:void(0)"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "javascript:void(0)",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockCopied": {
+      "label": "已複製 ✓",
+      "all": "微信已複製 ✓"
+    },
+    "dockReset": "ycc2489"
+  },
+  "local": {
+    "initial": {
+      "label": "initial",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑原木素装唐横刀一体花纹钢刀剑刀具防身冷兵器未开刃",
+          "price": "¥2,840",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "青龙偃月刀龙泉武圣关羽关公大刀冷艳锯碳钢冷兵器未开刃装饰摆件",
+          "price": "¥1,180",
+          "tag": "入门首选",
+          "badge": "热销",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 报个预算，我帮你挑最合适的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "tips": [
+      "掌柜在线 · 报个预算，我帮你挑最合适的一把",
+      "掌柜在线 · 想知道运到你那边多少钱？问我就行",
+      "掌柜在线 · 不知选哪把？说用途我帮你配"
+    ],
+    "catJian": {
+      "label": "cat-jian",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 434 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "龙泉剑正品汉剑八面宝剑真剑长剑冷兵器古风道具摆件花纹钢未开刃",
+          "price": "¥1,930",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s017",
+          "img": "/sites/luoyangyouyijia/t/s017_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑螭虎汉剑八面花纹钢收藏刀剑刀具防身冷兵器未开刃",
+          "price": "¥4,220",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s009",
+          "img": "/sites/luoyangyouyijia/t/s009_1.jpg"
+        }
+      ],
+      "cat": "jian",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 第一次买刀剑？我教你怎么挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 49948
+    },
+    "searchHans": {
+      "label": "search-hans",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 166 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "龙泉剑正品汉剑八面宝剑真剑长剑冷兵器古风道具摆件花纹钢未开刃",
+          "price": "¥1,930",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s017",
+          "img": "/sites/luoyangyouyijia/t/s017_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑螭虎汉剑八面花纹钢收藏刀剑刀具防身冷兵器未开刃",
+          "price": "¥4,220",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s009",
+          "img": "/sites/luoyangyouyijia/t/s009_1.jpg"
+        },
+        {
+          "name": "花纹钢八面汉剑 · 戎战",
+          "price": "¥1,170",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "g01",
+          "img": "/sites/luoyangyouyijia/t/g01_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "汉剑",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 第一次买刀剑？我教你怎么挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 20064
+    },
+    "sortAsc": {
+      "label": "sort-asc",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑 武术剑回笼穗 武术宝剑用带珠剑须剑穗冰丝",
+          "price": "¥420",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s036",
+          "img": "/sites/luoyangyouyijia/t/s036_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 剑套剑袋 龙泉剑单层剑袋 未开刃武术剑袋",
+          "price": "¥440",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s039",
+          "img": "/sites/luoyangyouyijia/t/s039_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 玉剑穗剑须 团队教练未开刃武术剑配件软剑搭配装饰",
+          "price": "¥440",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s045",
+          "img": "/sites/luoyangyouyijia/t/s045_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑 绿色多功能剑袋 晨练软剑携行袋 未开刃武术剑用品",
+          "price": "¥500",
+          "tag": "入门首选",
+          "badge": "",
+          "id": "s053",
+          "img": "/sites/luoyangyouyijia/t/s053_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "asc",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 第一次买刀剑？我教你怎么挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82454
+    },
+    "sortDesc": {
+      "label": "sort-desc",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "龙泉宝剑巨阙剑汉剑张叶胜作品大漆鞘八面花纹钢刀剑未开刃旗舰店",
+          "price": "¥307,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s154",
+          "img": "/sites/luoyangyouyijia/t/s154_1.jpg"
+        },
+        {
+          "name": "精品宝剑百炼手锻千层钢古法烧刃手工推磨珍珠鱼皮宝石唐剑未开刃",
+          "price": "¥95,840",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s044",
+          "img": "/sites/luoyangyouyijia/t/s044_1.jpg"
+        },
+        {
+          "name": "龙泉宝剑清龙泉剑张叶胜大师作品花纹钢真剑收藏刀剑未开刃旗舰店",
+          "price": "¥91,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s120",
+          "img": "/sites/luoyangyouyijia/t/s120_1.jpg"
+        },
+        {
+          "name": "龙泉宝剑张叶胜汉剑作品八面花纹钢镀银龙之剑长刀剑未开刃旗舰店",
+          "price": "¥91,520",
+          "tag": "花纹钢",
+          "badge": "",
+          "id": "s152",
+          "img": "/sites/luoyangyouyijia/t/s152_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "desc",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 第一次买刀剑？我教你怎么挑不踩雷",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": null,
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82449
+    },
+    "hans": {
+      "label": "hans",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hans",
+      "cur": "CNY",
+      "langSel": "hans",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龙泉宝剑原木素装唐横刀一体花纹钢刀剑刀具防身冷兵器未开刃",
+          "price": "¥2,840",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "归荣之剑 · 战友退伍纪念剑",
+          "price": "¥1,150",
+          "tag": "热销",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龙泉宝剑君临汉剑八面花纹钢一体刀剑刀具防身冷兵器未开刃",
+          "price": "¥5,340",
+          "tag": "花纹钢",
+          "badge": "热销",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "青龙偃月刀龙泉武圣关羽关公大刀冷艳锯碳钢冷兵器未开刃装饰摆件",
+          "price": "¥1,180",
+          "tag": "入门首选",
+          "badge": "热销",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "剑类"
+        ],
+        [
+          "dao",
+          "刀类"
+        ],
+        [
+          "qiangji",
+          "枪 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏级"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推荐排序"
+        ],
+        [
+          "hot",
+          "人气热销"
+        ],
+        [
+          "asc",
+          "价格由低到高"
+        ],
+        [
+          "desc",
+          "价格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜寻刀剑名称、材质…（简体繁体都行，可空格分开）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "剑类",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀类",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "枪 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏级",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 询价",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看实拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可邮寄",
+          "#"
+        ],
+        [
+          "7–10 个工作天到货",
+          "#"
+        ],
+        [
+          "7 天无条件退换",
+          "#"
+        ]
+      ],
+      "dockTip": "掌柜在线 · 报个预算，我帮你挑最合适的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "问价<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hans",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "en": {
+      "label": "en",
+      "url": "http://localhost:3100/baojian/",
+      "title": "Longquan Sword Shop · Hand‑forged · Collector‑grade blades",
+      "lang": "en",
+      "cur": "CNY",
+      "langSel": "en",
+      "count": "728 items",
+      "cards": 4,
+      "first": [
+        {
+          "name": "Longquan Sword · Pattern-welded steel",
+          "price": "¥2,840",
+          "tag": "Pattern steel",
+          "badge": "",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "Sword · High-manganese steel",
+          "price": "¥1,150",
+          "tag": "Best seller",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "Han Sword · Pattern-welded steel",
+          "price": "¥5,340",
+          "tag": "Pattern steel",
+          "badge": "",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "Green Dragon Crescent Blade · Carbon steel",
+          "price": "¥1,180",
+          "tag": "Starter pick",
+          "badge": "",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "All items"
+        ],
+        [
+          "jian",
+          "Swords"
+        ],
+        [
+          "dao",
+          "Sabers"
+        ],
+        [
+          "qiangji",
+          "Polearms"
+        ],
+        [
+          "shoucang",
+          "Collector"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "Recommended"
+        ],
+        [
+          "hot",
+          "Best selling"
+        ],
+        [
+          "asc",
+          "Price: low to high"
+        ],
+        [
+          "desc",
+          "Price: high to low"
+        ]
+      ],
+      "q": "",
+      "placeholder": "Search name, steel or type…",
+      "nav": [
+        [
+          "All items",
+          "/baojian/"
+        ],
+        [
+          "Swords",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "Sabers",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "Polearms",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "Collector",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "Ask price on WhatsApp",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "See real photos on LINE",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp: +852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE: ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "WeChat: ycc2489",
+          "#"
+        ],
+        [
+          "Shipped worldwide",
+          "#"
+        ],
+        [
+          "Ships in 7–10 working days",
+          "#"
+        ],
+        [
+          "7-day no-questions returns",
+          "#"
+        ]
+      ],
+      "dockTip": "We are online — want the landed cost to your country? Just ask",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "WeChat",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "Ask<br>now",
+      "wxLabels": [
+        "WeChat"
+      ],
+      "storedLang": "en",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 86161
+    },
+    "hant": {
+      "label": "hant",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "CNY",
+      "langSel": "hant",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "¥2,840",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "歸榮之劍 · 戰友退伍紀念劍",
+          "price": "¥1,150",
+          "tag": "熱銷",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龍泉寶劍君臨漢劍八面花紋鋼一體刀劍刀具防身冷兵器未開刃",
+          "price": "¥5,340",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "¥1,180",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "劍類",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀類",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可郵寄",
+          "#"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "#"
+        ],
+        [
+          "7 天無條件退換",
+          "#"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": null,
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "usd": {
+      "label": "usd",
+      "url": "http://localhost:3100/baojian/",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 728 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "歸榮之劍 · 戰友退伍紀念劍",
+          "price": "US$161",
+          "tag": "熱銷",
+          "badge": "",
+          "id": "d04",
+          "img": "/sites/luoyangyouyijia/t/d04_1.jpg"
+        },
+        {
+          "name": "正品龍泉寶劍君臨漢劍八面花紋鋼一體刀劍刀具防身冷兵器未開刃",
+          "price": "US$748",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s013",
+          "img": "/sites/luoyangyouyijia/t/s013_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        }
+      ],
+      "cat": "all",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "劍類",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀類",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可郵寄",
+          "#"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "#"
+        ],
+        [
+          "7 天無條件退換",
+          "#"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 82493
+    },
+    "queryDao": {
+      "label": "query-dao",
+      "url": "http://localhost:3100/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "/sites/luoyangyouyijia/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "/sites/luoyangyouyijia/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "劍類",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀類",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可郵寄",
+          "#"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "#"
+        ],
+        [
+          "7 天無條件退換",
+          "#"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockHidden": {
+      "label": "dock-hidden",
+      "url": "http://localhost:3100/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "/sites/luoyangyouyijia/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "/sites/luoyangyouyijia/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "劍類",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀類",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可郵寄",
+          "#"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "#"
+        ],
+        [
+          "7 天無條件退換",
+          "#"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock hide",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "flex",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockShown": {
+      "label": "dock-shown",
+      "url": "http://localhost:3100/baojian/?cat=dao",
+      "title": "龍泉劍舖 · 手工鍛打刀劍 · 收藏級",
+      "lang": "zh-Hant",
+      "cur": "USD",
+      "langSel": "hant",
+      "count": "共 209 件",
+      "cards": 4,
+      "first": [
+        {
+          "name": "正品龍泉寶劍原木素裝唐橫刀一體花紋鋼刀劍刀具防身冷兵器未開刃",
+          "price": "US$398",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s004",
+          "img": "/sites/luoyangyouyijia/t/s004_1.jpg"
+        },
+        {
+          "name": "青龍偃月刀龍泉武聖關羽關公大刀冷豔鋸碳鋼冷兵器未開刃裝飾擺件",
+          "price": "US$165",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s147",
+          "img": "/sites/luoyangyouyijia/t/s147_1.jpg"
+        },
+        {
+          "name": "龍泉手工茶刀一體茶針手工鍛打百鍊花紋鋼橇茶餅專用茶具茶道零配",
+          "price": "US$188",
+          "tag": "花紋鋼",
+          "badge": "熱銷",
+          "id": "s132",
+          "img": "/sites/luoyangyouyijia/t/s132_1.jpg"
+        },
+        {
+          "name": "白魚入舟一體手工研磨古法冷兵器未開刃寶劍刀具刀劍龍泉唐橫刀",
+          "price": "US$183",
+          "tag": "入門首選",
+          "badge": "熱銷",
+          "id": "s276",
+          "img": "/sites/luoyangyouyijia/t/s276_1.jpg"
+        }
+      ],
+      "cat": "dao",
+      "catOptions": [
+        [
+          "all",
+          "全部商品"
+        ],
+        [
+          "jian",
+          "劍類"
+        ],
+        [
+          "dao",
+          "刀類"
+        ],
+        [
+          "qiangji",
+          "槍 · 戟"
+        ],
+        [
+          "shoucang",
+          "收藏級"
+        ]
+      ],
+      "sort": "",
+      "sortOptions": [
+        [
+          "",
+          "推薦排序"
+        ],
+        [
+          "hot",
+          "人氣熱銷"
+        ],
+        [
+          "asc",
+          "價格由低到高"
+        ],
+        [
+          "desc",
+          "價格由高到低"
+        ]
+      ],
+      "q": "",
+      "placeholder": "搜尋刀劍名稱、材質…（簡體繁體都行，可空格分開）",
+      "nav": [
+        [
+          "全部商品",
+          "/baojian/"
+        ],
+        [
+          "劍類",
+          "/baojian/?cat=jian"
+        ],
+        [
+          "刀類",
+          "/baojian/?cat=dao"
+        ],
+        [
+          "槍 · 戟",
+          "/baojian/?cat=qiangji"
+        ],
+        [
+          "收藏級",
+          "/baojian/?cat=shoucang"
+        ]
+      ],
+      "hero": [
+        [
+          "WhatsApp 詢價",
+          "https://wa.me/85247418607?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%88%80%E5%8A%8D%E7%9A%84%E5%83%B9%E6%A0%BC%E8%88%87%E7%8F%BE%E8%B2%A8"
+        ],
+        [
+          "加 LINE 看實拍",
+          "https://line.me/ti/p/~ycc2489"
+        ]
+      ],
+      "footer": [
+        [
+          "WhatsApp：+852 47418607",
+          "https://wa.me/85247418607"
+        ],
+        [
+          "LINE：ycc2489",
+          "https://line.me/ti/p/~ycc2489"
+        ],
+        [
+          "微信：ycc2489",
+          "#"
+        ],
+        [
+          "全球皆可郵寄",
+          "#"
+        ],
+        [
+          "7–10 個工作天到貨",
+          "#"
+        ],
+        [
+          "7 天無條件退換",
+          "#"
+        ]
+      ],
+      "dockTip": "掌櫃在線 · 報個預算，我幫你挑最合適的一把",
+      "dockClass": "dock",
+      "dockBtns": [
+        [
+          "LINE",
+          "ycc2489",
+          "https://line.me/ti/p/~ycc2489",
+          "_blank"
+        ],
+        [
+          "WhatsApp",
+          "+852 47418607",
+          "https://wa.me/85247418607",
+          "_blank"
+        ],
+        [
+          "微信",
+          "ycc2489",
+          "#",
+          null
+        ]
+      ],
+      "peekDisplay": "none",
+      "peekHtml": "問價<br>最快",
+      "wxLabels": [
+        "微信"
+      ],
+      "storedLang": "hant",
+      "storedCur": "USD",
+      "gridCols": "275.5px 275.5px 275.5px 275.5px",
+      "scrollHeight": 24943
+    },
+    "dockCopied": {
+      "label": "已複製 ✓",
+      "all": "微信已複製 ✓"
+    },
+    "dockReset": "ycc2489"
+  }
+}
